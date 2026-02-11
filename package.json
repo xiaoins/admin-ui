@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@element-plus/icons-vue": "^2.3.2",
-    "axios": "^1.12.2",
+    "axios": "^1.13.5",
     "dayjs": "^1.11.18",
     "echarts": "^6.0.0",
     "element-plus": "^2.11.4",
